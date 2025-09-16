@@ -1,0 +1,24 @@
+﻿  Game.cpp
+  GameSPH.cpp
+  main.cpp
+  ParticleColorStrategy.cpp
+  ParticleManager.cpp
+C:\Users\woule\OneDrive - Collège de Bois-de-Boulogne\Session4\Programmation Avancee\420-J34-BB-TP1\TP1-VisualStudio\ParticleManager.cpp(156,39): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+C:\Users\woule\OneDrive - Collège de Bois-de-Boulogne\Session4\Programmation Avancee\420-J34-BB-TP1\TP1-VisualStudio\ParticleManager.cpp(157,39): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+C:\Users\woule\OneDrive - Collège de Bois-de-Boulogne\Session4\Programmation Avancee\420-J34-BB-TP1\TP1-VisualStudio\ParticleManager.cpp(204,39): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+C:\Users\woule\OneDrive - Collège de Bois-de-Boulogne\Session4\Programmation Avancee\420-J34-BB-TP1\TP1-VisualStudio\ParticleManager.cpp(205,39): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+C:\Users\woule\OneDrive - Collège de Bois-de-Boulogne\Session4\Programmation Avancee\420-J34-BB-TP1\TP1-VisualStudio\ParticleManager.cpp(293,9): warning C4244: 'initializing': conversion from 'double' to 'int', possible loss of data
+C:\Users\woule\OneDrive - Collège de Bois-de-Boulogne\Session4\Programmation Avancee\420-J34-BB-TP1\TP1-VisualStudio\ParticleManager.cpp(302,9): warning C4244: 'initializing': conversion from 'double' to 'int', possible loss of data
+C:\Users\woule\OneDrive - Collège de Bois-de-Boulogne\Session4\Programmation Avancee\420-J34-BB-TP1\TP1-VisualStudio\ParticleManager.cpp(315,21): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\woule\OneDrive - Collège de Bois-de-Boulogne\Session4\Programmation Avancee\420-J34-BB-TP1\TP1-VisualStudio\ParticleManager.cpp(327,22): warning C4244: '=': conversion from 'double' to 'int', possible loss of data
+C:\Users\woule\OneDrive - Collège de Bois-de-Boulogne\Session4\Programmation Avancee\420-J34-BB-TP1\TP1-VisualStudio\ParticleManager.cpp(328,19): warning C4244: '=': conversion from 'double' to 'int', possible loss of data
+C:\Users\woule\OneDrive - Collège de Bois-de-Boulogne\Session4\Programmation Avancee\420-J34-BB-TP1\TP1-VisualStudio\ParticleManager.cpp(330,15): warning C4244: '=': conversion from 'const double' to 'int', possible loss of data
+C:\Users\woule\OneDrive - Collège de Bois-de-Boulogne\Session4\Programmation Avancee\420-J34-BB-TP1\TP1-VisualStudio\ParticleManager.cpp(331,15): warning C4244: '=': conversion from 'const double' to 'int', possible loss of data
+C:\Users\woule\OneDrive - Collège de Bois-de-Boulogne\Session4\Programmation Avancee\420-J34-BB-TP1\TP1-VisualStudio\ParticleManager.cpp(339,49): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+C:\Users\woule\OneDrive - Collège de Bois-de-Boulogne\Session4\Programmation Avancee\420-J34-BB-TP1\TP1-VisualStudio\ParticleManager.cpp(340,49): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+C:\Users\woule\OneDrive - Collège de Bois-de-Boulogne\Session4\Programmation Avancee\420-J34-BB-TP1\TP1-VisualStudio\ParticleManager.cpp(389,26): warning C4244: 'return': conversion from 'double' to 'int', possible loss of data
+  Generating code
+  Previous IPDB was built with incompatible compiler, fall back to full compilation.
+  All 302 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  Finished generating code
+  TP1.vcxproj -> C:\Users\woule\OneDrive - Collège de Bois-de-Boulogne\Session4\Programmation Avancee\420-J34-BB-TP1\TP1-VisualStudio\x64\Release\TP1.exe
