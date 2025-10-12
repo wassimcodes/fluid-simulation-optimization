@@ -4,10 +4,6 @@ This project is a C++17 application that demonstrates a real-time fluid simulati
 
 ![Gif](Resources/gif1.gif)
 
-## Overview
-
-- **Window Title:** Smoothed-particle hydrodynamics simulation
-
 ## Performance Improvement
 
 Originally, the simulation supported around 350 particles in real time. By profiling and optimizing the code using the Visual Studio profiler, the simulation now efficiently handles over 2000 particles, resulting in smoother and more realistic fluid dynamics.
